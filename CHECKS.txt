@@ -1,0 +1,18 @@
+Checks of this repository, 31 December 2026
+Both scripts were run in a fresh copy of the files listed in SHA256SUMS, next to other long computations on the same machine.
+Machine: Apple Silicon, macOS; Apple clang; Python 3.9; Lean 4.34.1 (commit 5045d0056413266e57c625dcd7c365b10e377c52).
+
+sh reproduce.sh          REPRODUCED, 5 min 18 s
+  24-letter word         all 5,040 orderings found
+  known values           lengths 4, 8, 12, 17 for 3 to 6 letters; one letter less: none (both programs)
+  brute force            4 letters, length 11: 2,745 classes; 5 letters, length 12: 17 classes (as in the searches)
+  7 letters, length 23   0 words in search.cpp (two parts), 0 words in setcover.cpp
+  intermediate stages    127 numbers of classes, identical in both programs
+  logs                   logs/search_7_23_part0.log, logs/search_7_23_part1.log, logs/setcover_7_23.log
+
+sh lean/build.sh         BUILD OK, 41 min 6 s
+  r7 : IsR 7 24          axioms propext, Classical.choice, Quot.sound and one native_decide axiom (none23)
+  leanchecker            all modules replayed without error
+  log                    logs/lean_build.log
+
+Not checked: other operating systems; the Lean installation against the official release.
