@@ -72,6 +72,11 @@ The scripts write to `runs/` and `lean/build/` (or to a directory given as argum
 and `BUILD OK`. `logs/` holds their output from the run described in [CHECKS.txt](CHECKS.txt). `SHA256SUMS` lists the sha256 of every other
 file (`shasum -a 256 -c SHA256SUMS`).
 
+## Cite
+
+Version 1.0.0 is archived at Zenodo: [doi:10.5281/zenodo.25840753](https://doi.org/10.5281/zenodo.25840753). The DOI for all versions is
+[10.5281/zenodo.25840752](https://doi.org/10.5281/zenodo.25840752). For the value r(7) = 24, please cite the earlier work listed above.
+
 ## Limits
 
 - The two C++ programs are separate, but both use the deletion step above. The Lean proof covers that step.
