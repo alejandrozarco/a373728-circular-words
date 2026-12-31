@@ -1,0 +1,40 @@
+{
+  "title": "A Lean 4 proof that r(7) = 24: circular words containing every ordering of 7 letters (OEIS A373728)",
+  "upload_type": "software",
+  "version": "1.0.0",
+  "description": "<p>r(n) is the least length of a circular word from which every ordering of n letters can be read as a subsequence, starting anywhere and going around at most once. This archive contains a Lean 4 proof that r(7) = 24, both that 24 letters are enough and that 23 are not, together with two exhaustive search programs and their logs. The value itself is not new: it was published in November 2026 by DannyExperiments (doi:10.5281/zenodo.24518488), whose lower bound was not formalized. The lower bound here uses native_decide, so for that step the Lean compiler and runtime are trusted as well as the kernel. The programs, proof and text were written by AI assistants directed by the depositor and reviewed by AI agents; no human has reviewed them line by line. See README.md and AI_DISCLOSURE.md.</p>",
+  "creators": [
+    {
+      "name": "Zarco, Alex"
+    }
+  ],
+  "keywords": [
+    "OEIS A373728",
+    "permutations",
+    "subsequences",
+    "circular words",
+    "rosaries",
+    "Lean 4",
+    "formal verification"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://oeis.org/A373728",
+      "relation": "isSupplementTo",
+      "resource_type": "dataset"
+    },
+    {
+      "identifier": "10.5281/zenodo.24518488",
+      "relation": "references"
+    },
+    {
+      "identifier": "10.5281/zenodo.25007485",
+      "relation": "references"
+    },
+    {
+      "identifier": "10.1016/j.disc.2011.12.027",
+      "relation": "references"
+    }
+  ],
+  "license": "MIT"
+}
